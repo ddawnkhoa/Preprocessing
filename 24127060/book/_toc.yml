@@ -1,0 +1,8 @@
+format: jb-book
+root: index
+chapters:
+  - file: 01_time_series_eda
+  - file: 02_time_series_preprocessing
+  - file: 03_text_eda
+  - file: 04_text_preprocessing
+  - file: report
