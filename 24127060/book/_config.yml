@@ -1,4 +1,6 @@
 title: Tiền xử lý dữ liệu
-author: Chưa cập nhật
+author: Lý Đăng Khoa - 24127060
 execute:
   execute_notebooks: auto
+  timeout: 300
+  raise_on_error: true
