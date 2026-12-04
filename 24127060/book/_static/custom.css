@@ -1,0 +1,26 @@
+/* Keep pandas output readable within the article at any viewport width. */
+.bd-article .cell_output .output.text_html {
+  max-width: 100%;
+  overflow-x: auto;
+  padding-bottom: 0.4rem;
+}
+
+.bd-article .cell_output table.dataframe {
+  width: max-content;
+  max-width: none;
+  margin: 0.5rem 0 1rem;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+.bd-article .cell_output table.dataframe th,
+.bd-article .cell_output table.dataframe td {
+  padding: 0.5rem 0.8rem;
+  white-space: nowrap;
+  line-height: 1.4;
+  vertical-align: middle;
+}
+
+.bd-article .cell_output table.dataframe thead th {
+  text-align: left;
+}
