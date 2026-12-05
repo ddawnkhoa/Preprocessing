@@ -1,6 +1,6 @@
 title: Tiền xử lý dữ liệu
 author: Lý Đăng Khoa - 24127060
 execute:
-  execute_notebooks: auto
-  timeout: 300
+  execute_notebooks: force
+  timeout: 1200
   raise_on_error: true
