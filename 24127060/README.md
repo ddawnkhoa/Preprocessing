@@ -4,7 +4,7 @@
 
 - Sinh viên: **Lý Đăng Khoa**
 - MSSV: **24127060**
-- Jupyter Book đã xuất bản: **chưa xuất bản**
+- Jupyter Book đã xuất bản: **https://ddawnkhoa.github.io/Preprocessing/**
 - Dữ liệu điện: [Electricity Hourly của Monash trên Hugging Face](https://huggingface.co/datasets/sktime/tsf-datasets/tree/main/electricity_hourly_dataset). Bản theo giờ gồm 321 chuỗi khách hàng tại Bồ Đào Nha, giai đoạn 2012–2014. [Hồ sơ bộ dữ liệu Monash](https://zenodo.org/records/3898439), [nguồn gốc UCI](https://archive.ics.uci.edu/dataset/321/electricityloaddiagrams20112014).
 - Dữ liệu văn bản: [IMDB](https://huggingface.co/datasets/stanfordnlp/imdb) (đánh giá phim, hai nhãn cảm xúc).
 
